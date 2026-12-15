@@ -1,0 +1,302 @@
+[
+  {
+    "id": "RC-001",
+    "category": "emotional_connection",
+    "text": "Kapan kamu merasa paling dicintai olehku?"
+  },
+  {
+    "id": "RC-002",
+    "category": "emotional_connection",
+    "text": "Hal kecil apa yang kulakukan yang ternyata sangat berarti bagimu?"
+  },
+  {
+    "id": "RC-003",
+    "category": "emotional_connection",
+    "text": "Kapan kamu merasa paling dekat denganku tanpa perlu banyak bicara?"
+  },
+  {
+    "id": "RC-004",
+    "category": "emotional_connection",
+    "text": "Pernahkah kamu merasa kesepian meskipun sedang bersamaku?"
+  },
+  {
+    "id": "RC-005",
+    "category": "emotional_connection",
+    "text": "Apa yang paling kamu rindukan dari hubungan kita ketika kita berjauhan?"
+  },
+  {
+    "id": "RC-006",
+    "category": "emotional_connection",
+    "text": "Apa yang bisa kulakukan agar kamu merasa lebih dipahami, bukan sekadar didengarkan?"
+  },
+  {
+    "id": "RC-007",
+    "category": "emotional_connection",
+    "text": "Momen apa dalam hubungan kita yang ingin kamu ingat seumur hidup?"
+  },
+  {
+    "id": "RC-008",
+    "category": "emotional_connection",
+    "text": "Apa bentuk perhatian yang paling kamu butuhkan ketika sedang mengalami hari yang berat?"
+  },
+  {
+    "id": "RC-009",
+    "category": "emotional_connection",
+    "text": "Apa yang ingin kamu lakukan lebih sering bersamaku agar kita semakin dekat?"
+  },
+  {
+    "id": "RC-010",
+    "category": "emotional_connection",
+    "text": "Apa hal tentang hubungan kita yang menurutmu tidak boleh kita anggap remeh?"
+  },
+  {
+    "id": "RC-011",
+    "category": "honesty_vulnerability",
+    "text": "Apa hal tentang dirimu yang paling kamu takut aku ketahui?"
+  },
+  {
+    "id": "RC-012",
+    "category": "honesty_vulnerability",
+    "text": "Apa yang belum kamu ceritakan kepadaku karena takut aku akan meninggalkanmu?"
+  },
+  {
+    "id": "RC-013",
+    "category": "honesty_vulnerability",
+    "text": "Pernahkah kamu berpura-pura baik-baik saja di depanku karena takut membebaniku?"
+  },
+  {
+    "id": "RC-014",
+    "category": "honesty_vulnerability",
+    "text": "Apa ketakutan terbesar yang kamu rasakan ketika semakin dekat dengan seseorang?"
+  },
+  {
+    "id": "RC-015",
+    "category": "honesty_vulnerability",
+    "text": "Bagian mana dari dirimu yang paling ingin kamu terima, tetapi masih sulit kamu terima sendiri?"
+  },
+  {
+    "id": "RC-016",
+    "category": "honesty_vulnerability",
+    "text": "Apa kebutuhan emosionalmu yang selama ini sulit kamu sampaikan kepadaku?"
+  },
+  {
+    "id": "RC-017",
+    "category": "honesty_vulnerability",
+    "text": "Apakah ada orang lain yang lebih mengenalmu daripada aku?"
+  },
+  {
+    "id": "RC-018",
+    "category": "honesty_vulnerability",
+    "text": "Pengalaman masa lalu apa yang memengaruhi caramu menerima cinta hari ini?"
+  },
+  {
+    "id": "RC-019",
+    "category": "honesty_vulnerability",
+    "text": "Apa yang paling sulit bagimu untuk percayai ketika aku mengatakan bahwa aku mencintaimu?"
+  },
+  {
+    "id": "RC-020",
+    "category": "honesty_vulnerability",
+    "text": "Apa yang ingin kamu dengar dariku, tetapi tidak pernah berani kamu minta?"
+  },
+  {
+    "id": "RC-021",
+    "category": "trust_loyalty",
+    "text": "Jika aku selingkuh, apakah kamu akan memaafkanku?"
+  },
+  {
+    "id": "RC-022",
+    "category": "trust_loyalty",
+    "text": "Menurutmu, pada titik mana kedekatan dengan orang lain berubah menjadi perselingkuhan?"
+  },
+  {
+    "id": "RC-023",
+    "category": "trust_loyalty",
+    "text": "Apa yang paling bisa membuatmu kehilangan kepercayaan kepadaku?"
+  },
+  {
+    "id": "RC-024",
+    "category": "trust_loyalty",
+    "text": "Jika kamu mulai memiliki perasaan terhadap orang lain, bagaimana kamu akan menyikapinya?"
+  },
+  {
+    "id": "RC-025",
+    "category": "trust_loyalty",
+    "text": "Menurutmu, apa perbedaan antara menjaga privasi dan menyembunyikan sesuatu dari pasangan?"
+  },
+  {
+    "id": "RC-026",
+    "category": "trust_loyalty",
+    "text": "Apa yang membuatmu merasa aman untuk mempercayakan perasaanmu kepadaku?"
+  },
+  {
+    "id": "RC-027",
+    "category": "trust_loyalty",
+    "text": "Jika kamu mengetahui aku pernah berbohong tentang sesuatu yang penting, apa yang kamu butuhkan dariku?"
+  },
+  {
+    "id": "RC-028",
+    "category": "trust_loyalty",
+    "text": "Apakah ada batasan dalam hubungan dengan orang lain yang menurutmu penting untuk kita sepakati?"
+  },
+  {
+    "id": "RC-029",
+    "category": "trust_loyalty",
+    "text": "Jika seseorang yang lebih menarik menurutmu mendekatimu, apa arti komitmen kita dalam situasi itu?"
+  },
+  {
+    "id": "RC-030",
+    "category": "trust_loyalty",
+    "text": "Menurutmu, apakah kepercayaan yang pernah rusak bisa kembali seperti semula?"
+  },
+  {
+    "id": "RC-031",
+    "category": "conflict_repair",
+    "text": "Apa yang biasanya kamu butuhkan dariku ketika kita sedang bertengkar?"
+  },
+  {
+    "id": "RC-032",
+    "category": "conflict_repair",
+    "text": "Pernahkah ada perkataan atau tindakanku yang melukaimu, tetapi belum sempat kita bicarakan dengan baik?"
+  },
+  {
+    "id": "RC-033",
+    "category": "conflict_repair",
+    "text": "Apa yang membuatmu merasa sebuah permintaan maaf benar-benar tulus?"
+  },
+  {
+    "id": "RC-034",
+    "category": "conflict_repair",
+    "text": "Kesalahan seperti apa yang menurutmu tidak bisa kamu maafkan dalam sebuah hubungan?"
+  },
+  {
+    "id": "RC-035",
+    "category": "conflict_repair",
+    "text": "Ketika kita tidak sepakat, apa yang membuatmu tetap merasa dihargai?"
+  },
+  {
+    "id": "RC-036",
+    "category": "conflict_repair",
+    "text": "Saat kamu membutuhkan ruang untuk sendiri, bagaimana kamu ingin kita tetap menjaga hubungan?"
+  },
+  {
+    "id": "RC-037",
+    "category": "conflict_repair",
+    "text": "Apa kebiasaan kita saat menghadapi masalah yang menurutmu perlu kita ubah?"
+  },
+  {
+    "id": "RC-038",
+    "category": "conflict_repair",
+    "text": "Bagaimana kita bisa memperbaiki hubungan ketika salah satu dari kita merasa sudah berusaha sendirian?"
+  },
+  {
+    "id": "RC-039",
+    "category": "identity_boundaries",
+    "text": "Apakah ada bagian dari diriku yang sebenarnya sulit kamu terima?"
+  },
+  {
+    "id": "RC-040",
+    "category": "identity_boundaries",
+    "text": "Apakah kamu mencintaiku karena siapa diriku sekarang, atau karena siapa yang kamu harapkan dariku?"
+  },
+  {
+    "id": "RC-041",
+    "category": "identity_boundaries",
+    "text": "Dalam hal apa kamu ingin tetap menjadi dirimu sendiri meskipun hubungan kita semakin serius?"
+  },
+  {
+    "id": "RC-042",
+    "category": "identity_boundaries",
+    "text": "Apa batasan pribadi yang penting bagimu meskipun kita saling mencintai?"
+  },
+  {
+    "id": "RC-043",
+    "category": "identity_boundaries",
+    "text": "Prinsip hidup apa yang tidak akan kamu korbankan, bahkan demi aku?"
+  },
+  {
+    "id": "RC-044",
+    "category": "identity_boundaries",
+    "text": "Apa yang ingin kamu ubah dalam dirimu karena pilihanmu sendiri, bukan karena tuntutanku?"
+  },
+  {
+    "id": "RC-045",
+    "category": "identity_boundaries",
+    "text": "Apa yang membuatmu merasa dihormati ketika kamu belum siap menerima suatu bentuk kedekatan?"
+  },
+  {
+    "id": "RC-046",
+    "category": "identity_boundaries",
+    "text": "Apa perbedaan antara kita yang justru ingin kamu pertahankan?"
+  },
+  {
+    "id": "RC-047",
+    "category": "commitment_growth",
+    "text": "Apa arti hubungan yang serius bagimu, di luar status atau rencana pernikahan?"
+  },
+  {
+    "id": "RC-048",
+    "category": "commitment_growth",
+    "text": "Apa yang membuatmu yakin ingin terus menjalani hubungan ini denganku?"
+  },
+  {
+    "id": "RC-049",
+    "category": "commitment_growth",
+    "text": "Apa keraguan terbesarmu jika suatu hari kita memutuskan untuk menikah?"
+  },
+  {
+    "id": "RC-050",
+    "category": "commitment_growth",
+    "text": "Bagaimana kamu membedakan keinginan untuk terus bersamaku dengan rasa takut kehilangan aku?"
+  },
+  {
+    "id": "RC-051",
+    "category": "commitment_growth",
+    "text": "Jika suatu hari perasaanmu terhadapku berubah, bagaimana kamu ingin membicarakannya denganku?"
+  },
+  {
+    "id": "RC-052",
+    "category": "commitment_growth",
+    "text": "Apa yang ingin kita tumbuhkan bersama sebelum melangkah ke jenjang yang lebih serius?"
+  },
+  {
+    "id": "RC-053",
+    "category": "commitment_growth",
+    "text": "Jika impian terbesar kita membawa kita ke arah yang berbeda, bagaimana kamu ingin kita mengambil keputusan?"
+  },
+  {
+    "id": "RC-054",
+    "category": "commitment_growth",
+    "text": "Apa tanda bahwa memperjuangkan hubungan masih sehat bagi kita, dan kapan kita perlu mempertimbangkan arah yang berbeda?"
+  },
+  {
+    "id": "RC-055",
+    "category": "future_uncertainty",
+    "text": "Jika nanti kita menikah dan aku divonis mandul, apakah kamu masih menerimaku?"
+  },
+  {
+    "id": "RC-056",
+    "category": "future_uncertainty",
+    "text": "Jika keluargamu tidak merestui hubungan kita, bagaimana kamu akan mengambil keputusan?"
+  },
+  {
+    "id": "RC-057",
+    "category": "future_uncertainty",
+    "text": "Jika kondisi finansialku jauh lebih buruk daripada saat ini, apakah keputusanmu untuk melangkah lebih serius denganku akan berubah?"
+  },
+  {
+    "id": "RC-058",
+    "category": "future_uncertainty",
+    "text": "Jika suatu hari aku mengalami sakit yang mengubah cara kita menjalani hubungan, apa yang akan menjadi pertimbanganmu dalam menghadapi keadaan itu?"
+  },
+  {
+    "id": "RC-059",
+    "category": "future_uncertainty",
+    "text": "Jika kita harus menjalani hubungan jarak jauh lebih lama dari yang kita bayangkan, apa yang kamu butuhkan agar hubungan kita tetap sehat?"
+  },
+  {
+    "id": "RC-060",
+    "category": "future_uncertainty",
+    "text": "Jika kehidupan yang kita impikan bersama ternyata tidak terwujud, apa yang masih ingin kamu perjuangkan dalam hubungan kita?"
+  }
+]

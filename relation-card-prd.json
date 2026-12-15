@@ -1,0 +1,1171 @@
+{
+  "document": {
+    "type": "Product Requirements Document (PRD)",
+    "project_name": "Relation Card",
+    "version": "1.0.0",
+    "status": "scope_finalized",
+    "language": "id-ID",
+    "description": "Spesifikasi MVP website kartu deep-talk untuk pasangan yang masih berpacaran dan ingin mempererat hubungan sebelum menuju jenjang yang lebih serius.",
+    "decision_policy": {
+      "confirmed": "Scope produk, target pengguna, 60 pertanyaan, prinsip tanpa penilaian, prioritas animasi, stack sederhana, palet warna, dan penundaan GSAP telah disepakati.",
+      "proposed_defaults": "Detail gesture, durasi animasi, tipografi, copy antarmuka, pembagian kategori, dan 60 naskah pertanyaan merupakan rancangan implementasi yang dapat disesuaikan tanpa mengubah tujuan produk.",
+      "content_review": "Bank pertanyaan dalam PRD adalah draft editorial lengkap untuk implementasi awal; redaksi masing-masing belum disetujui satu per satu."
+    }
+  },
+  "product": {
+    "name": "Relation Card",
+    "type": "Static interactive web experience",
+    "tagline": "One card. Two hearts. Honest conversations.",
+    "vision": "Menciptakan ruang percakapan yang intim dan jujur bagi pasangan untuk saling memahami, mempererat kedekatan emosional, dan mengenali harapan serta nilai masing-masing sebelum mengambil langkah yang lebih serius.",
+    "problem_statement": "Banyak pasangan ingin mengenal satu sama lain lebih dalam tetapi tidak selalu mengetahui cara memulai percakapan yang sensitif, personal, atau bermakna.",
+    "value_proposition": "Satu dek digital berisi 60 pertanyaan deep-talk dengan pengalaman mengambil, membalik, dan menggeser kartu yang terasa natural seperti memainkan kartu fisik.",
+    "goals": [
+      "Memfasilitasi percakapan bermakna yang mempererat hubungan saat ini.",
+      "Mendorong keterbukaan, empati, dan pemahaman dua arah.",
+      "Membantu pasangan mendiskusikan komitmen dan kemungkinan hidup di masa depan tanpa mengasumsikan bahwa mereka sudah menikah.",
+      "Menyajikan pengalaman visual yang elegan, interaktif, dan menyenangkan tanpa kompleksitas teknis yang tidak diperlukan."
+    ],
+    "non_goals": [
+      "Mengukur kecocokan pasangan atau memberi skor hubungan.",
+      "Menjadi tes psikologis, diagnosis hubungan, atau alat untuk memutuskan apakah pasangan layak dipertahankan.",
+      "Menggantikan konseling atau menjadi panduan operasional rumah tangga.",
+      "Menilai, menyimpan, menganalisis, atau memublikasikan jawaban pasangan."
+    ],
+    "success_definition": "Website memuat tepat 60 pertanyaan unik, seluruh kartu dapat diakses tanpa duplikasi dalam satu putaran dek, dan pengalaman animasi serta navigasi terasa responsif di perangkat desktop maupun mobile. Tidak ada ukuran keberhasilan hubungan atau skor pengguna."
+  },
+  "target_audience": {
+    "primary": "Pasangan yang masih berpacaran, ingin mempererat hubungan, dan sedang mempertimbangkan komitmen jangka panjang atau pernikahan.",
+    "relationship_stage": "Dating / pre-marriage; bukan pasangan yang diasumsikan sudah menikah.",
+    "use_cases": [
+      "Deep-talk saat quality time secara langsung.",
+      "Deep-talk pasangan LDR melalui panggilan suara, video, atau screen sharing.",
+      "Memulai percakapan tentang nilai, batasan, rasa aman, dan harapan hubungan.",
+      "Membicarakan skenario masa depan yang membantu mengenal sikap dan cara berpikir pasangan."
+    ],
+    "usage_model": "Satu perangkat atau satu layar bersama. Kedua pasangan dapat menjawab secara lisan, bergantian, atau memilih melewati pertanyaan. Tidak ada sinkronisasi antardevice dalam MVP."
+  },
+  "product_principles": [
+    "Tidak ada jawaban benar atau salah.",
+    "Tujuan percakapan adalah memahami, bukan menguji atau menjebak pasangan.",
+    "Kedua pasangan memiliki kesempatan yang sama untuk berbicara.",
+    "Setiap pertanyaan boleh dilewati tanpa alasan dan tanpa penalti.",
+    "Jawaban tidak seharusnya digunakan untuk menyerang atau memaksa pasangan.",
+    "Jawaban hipotetis bukan bukti pasti bagaimana seseorang akan bertindak dalam situasi nyata.",
+    "Tidak ada skor, interpretasi jawaban, klasifikasi pasangan, rekomendasi keputusan hubungan, atau input jawaban.",
+    "Animasi mendukung pengalaman, tetapi tidak boleh menghalangi akses terhadap pertanyaan."
+  ],
+  "content_requirements": {
+    "question_count": 60,
+    "cards_per_question": 1,
+    "locale": "id-ID",
+    "display_categories": false,
+    "category_selection": false,
+    "difficulty_levels": false,
+    "tone": [
+      "intim",
+      "jujur",
+      "reflektif",
+      "berani",
+      "natural",
+      "tidak menghakimi"
+    ],
+    "editorial_rules": {
+      "required": [
+        "Gunakan bahasa Indonesia yang natural dengan sapaan aku, kamu, atau kita.",
+        "Utamakan kedekatan emosional, kejujuran, kerentanan, kepercayaan, penerimaan, konflik, batasan, dan komitmen.",
+        "Sertakan pertanyaan yang membuat pasangan terdiam dan berpikir secara mendalam, termasuk skenario hipotetis yang bermakna.",
+        "Seimbangkan pertanyaan berat dengan pertanyaan hangat dan apresiatif.",
+        "Pertanyaan mengenai pernikahan atau kondisi setelah menikah harus bersifat hipotetis dan relevan dengan penerimaan atau komitmen saat ini.",
+        "Berikan satu fokus percakapan yang jelas per kartu dan hindari pertanyaan yang berulang secara substansi.",
+        "Pertanyaan ya/tidak boleh digunakan untuk membuka diskusi, tetapi tidak dinilai sebagai pilihan benar atau salah."
+      ],
+      "avoid": [
+        "Pertanyaan yang mengasumsikan pasangan sudah menikah atau sudah mempunyai anak.",
+        "Pertanyaan operasional rumah tangga seperti pembagian pekerjaan rumah, tagihan bulanan, pengasuhan harian, atau pembagian jadwal keluarga.",
+        "Pertanyaan yang menjadikan pengorbanan, toleransi terhadap perselingkuhan, atau pengabaian batasan pribadi sebagai satu-satunya bukti cinta.",
+        "Bahasa manipulatif, merendahkan, diskriminatif, atau menyiratkan kewajiban menjawab.",
+        "Dominasi pertanyaan mengenai skenario buruk, pernikahan, atau persoalan praktis rumah tangga."
+      ]
+    },
+    "internal_categories": [
+      {
+        "id": "emotional_connection",
+        "name": "Kedekatan emosional",
+        "count": 10
+      },
+      {
+        "id": "honesty_vulnerability",
+        "name": "Kejujuran dan kerentanan",
+        "count": 10
+      },
+      {
+        "id": "trust_loyalty",
+        "name": "Kepercayaan dan kesetiaan",
+        "count": 10
+      },
+      {
+        "id": "conflict_repair",
+        "name": "Konflik, komunikasi, dan pemulihan",
+        "count": 8
+      },
+      {
+        "id": "identity_boundaries",
+        "name": "Penerimaan, identitas, dan batasan",
+        "count": 8
+      },
+      {
+        "id": "commitment_growth",
+        "name": "Komitmen, pilihan, dan pertumbuhan",
+        "count": 8
+      },
+      {
+        "id": "future_uncertainty",
+        "name": "Masa depan dan ketidakpastian hidup",
+        "count": 6
+      }
+    ],
+    "data_model": {
+      "source_file": "data/questions.json",
+      "format": "JSON array of question objects",
+      "required_fields": {
+        "id": "string; unique and stable",
+        "category": "string; internal editorial category ID",
+        "text": "string; non-empty Indonesian question"
+      },
+      "constraints": [
+        "exactly 60 objects",
+        "unique IDs",
+        "unique normalized texts",
+        "each category must be a valid internal category"
+      ],
+      "seed_source": "Extract question_bank.questions from this PRD into data/questions.json."
+    }
+  },
+  "scope": {
+    "in_scope": [
+      "Landing screen, start session, and single randomized 60-card deck.",
+      "Physical-style card stack, shuffle, draw, flip, drag, swipe, and transitions.",
+      "Previous, next, skip, progress indicator, restart, and completion screen.",
+      "Touch, mouse, keyboard, and reduced-motion support.",
+      "Responsive static website with Indonesian question content."
+    ],
+    "out_of_scope": [
+      "Authentication, user profiles, accounts, backend, database, and external data APIs.",
+      "Online multiplayer, room codes, real-time synchronization, or chat.",
+      "Answer form, answer history, favorites, scores, AI recommendations, personality test, or relationship report.",
+      "Category filters, difficulty selector, paid features, user-generated questions, and admin dashboard.",
+      "Tracking analytics, advertising, or monetization in the MVP.",
+      "Audio and haptics as mandatory features."
+    ]
+  },
+  "experience": {
+    "design_direction": "Minimalist, intimate, elegant, emotional, and premium. Berfokus pada kartu dan tipografi, bukan ornamen romantis berlebihan.",
+    "screens": [
+      {
+        "id": "welcome",
+        "purpose": "Memperkenalkan Relation Card dan mengundang pasangan memulai percakapan.",
+        "elements": [
+          "Wordmark Relation Card",
+          "Tagline",
+          "Tumpukan kartu sebagai focal point",
+          "Deskripsi singkat",
+          "Tombol Mulai",
+          "Pesan bahwa tidak ada jawaban benar atau salah dan pertanyaan boleh dilewati."
+        ]
+      },
+      {
+        "id": "deck",
+        "purpose": "Menyajikan satu kartu aktif pada satu waktu.",
+        "elements": [
+          "Wordmark kecil",
+          "Posisi kartu (contoh 01 / 60)",
+          "Tumpukan kartu",
+          "Sisi belakang dan depan kartu",
+          "Petunjuk membuka kartu",
+          "Sebelumnya",
+          "Selanjutnya",
+          "Lewati",
+          "Mulai ulang"
+        ]
+      },
+      {
+        "id": "completion",
+        "purpose": "Menutup putaran tanpa menilai hubungan.",
+        "elements": [
+          "Pesan penutup hangat",
+          "Tombol Kartu terakhir",
+          "Tombol Main lagi"
+        ]
+      },
+      {
+        "id": "error",
+        "purpose": "Menampilkan kegagalan pemuatan pertanyaan dengan cara yang mudah dipahami.",
+        "elements": [
+          "Pesan kesalahan singkat",
+          "Tombol Coba lagi"
+        ]
+      }
+    ],
+    "primary_flow": [
+      "Pengguna membuka welcome screen dan melihat tumpukan kartu.",
+      "Pengguna memilih Mulai; aplikasi membuat urutan acak dari tepat 60 ID dan menampilkan animasi shuffle.",
+      "Kartu pertama diangkat dari tumpukan dengan sisi belakang menghadap pengguna.",
+      "Pengguna mengetuk atau mengaktifkan kartu untuk membalik dan membaca pertanyaan.",
+      "Pasangan membahas pertanyaan secara lisan, tanpa batas waktu dan tanpa memasukkan jawaban.",
+      "Pengguna memilih Selanjutnya atau swipe ke kiri untuk maju; Lewati juga memindahkan posisi satu langkah tanpa penalti.",
+      "Pengguna dapat kembali ke kartu sebelumnya dengan tombol Sebelumnya atau swipe ke kanan.",
+      "Setelah pengguna memilih maju atau lewati pada kartu terakhir, aplikasi menampilkan completion screen.",
+      "Main lagi membuat sesi baru dengan urutan acak baru."
+    ],
+    "navigation_defaults": {
+      "initial_card_face": "back",
+      "reveal": "Tap/click atau aktivasi keyboard pada kartu.",
+      "next": "Tombol Selanjutnya atau swipe kiri; tersedia setelah kartu dibuka.",
+      "skip": "Tombol Lewati; tersedia baik sebelum maupun sesudah membuka kartu.",
+      "previous": "Tombol Sebelumnya atau swipe kanan; tidak tersedia pada indeks pertama.",
+      "revisit": "Kartu yang sudah dibuka tetap terbuka ketika dikunjungi ulang; kartu yang sebelumnya dilewati tanpa dibuka tetap tertutup.",
+      "progress": "Menunjukkan posisi kartu dalam urutan dek, bukan skor, jumlah jawaban, atau tingkat kecocokan.",
+      "restart": "Mulai ulang di tengah sesi meminta konfirmasi singkat sebelum membuang urutan sesi saat ini.",
+      "completion_back": "Kartu terakhir mengembalikan pengguna ke posisi terakhir dalam sesi yang sama.",
+      "reload": "Refresh halaman memulai ulang dari welcome screen; tidak ada resume sesi dalam MVP.",
+      "auto_advance": false
+    },
+    "ui_copy": {
+      "welcome_title": "Seberapa dalam kita saling mengenal?",
+      "welcome_description": "60 pertanyaan untuk saling memahami, lebih dekat, dan mengenal satu sama lain dengan lebih jujur.",
+      "principle_note": "Tidak ada jawaban benar atau salah. Jawablah dengan jujur, dengarkan satu sama lain, dan lewati pertanyaan yang belum siap kalian bahas.",
+      "reveal_hint": "Ketuk kartu untuk membukanya.",
+      "swipe_hint": "Geser ke kiri untuk lanjut, ke kanan untuk kembali.",
+      "completion_title": "Masih banyak hal untuk saling mengenal.",
+      "completion_description": "Enam puluh kartu telah tersedia untuk kalian jelajahi. Semoga percakapan hari ini membuat kalian semakin memahami satu sama lain.",
+      "restart_confirmation": "Mulai ulang sesi dan acak kembali seluruh kartu?",
+      "error_message": "Pertanyaan belum dapat dimuat. Silakan coba lagi."
+    }
+  },
+  "design_system": {
+    "colors": {
+      "warm_ivory": {
+        "hex": "#F5EEE4",
+        "usage": "Latar halaman dan permukaan kartu depan."
+      },
+      "soft_mocha": {
+        "hex": "#C9AD9A",
+        "usage": "Lapisan dek, ornamen, dan border dekoratif."
+      },
+      "dusty_rose": {
+        "hex": "#9C6468",
+        "usage": "Aksen, punggung kartu, dan elemen dekoratif; periksa kontras sebelum digunakan sebagai teks."
+      },
+      "dark_burgundy": {
+        "hex": "#3D2C2E",
+        "usage": "Teks utama, tombol primer, dan detail berkontras tinggi."
+      }
+    },
+    "typography": {
+      "question": {
+        "preferred": "Cormorant Garamond",
+        "fallback": "Georgia, serif",
+        "style": "Serif yang elegan dengan line-height nyaman."
+      },
+      "interface": {
+        "preferred": "Inter",
+        "fallback": "system-ui, sans-serif"
+      },
+      "font_loading": "Self-host bila font kustom digunakan; fallback harus bekerja tanpa jaringan tambahan."
+    },
+    "card": {
+      "shape": "Portrait, sudut membulat, border halus, dan bayangan berlapis.",
+      "aspect_ratio": "Approximately 3:4; sesuaikan tinggi dengan pertanyaan dan viewport.",
+      "front": [
+        "Label brand kecil",
+        "Pertanyaan sebagai fokus utama",
+        "Ornamen minimal",
+        "Nomor posisi kartu bila diperlukan"
+      ],
+      "back": [
+        "Warna aksen burgundy atau dusty rose",
+        "Wordmark atau motif garis sederhana",
+        "Tanpa pertanyaan yang terlihat sebelum flip"
+      ],
+      "visible_layers": "Maksimal 5 kartu visual termasuk kartu aktif; kurangi lapisan mendekati akhir dek.",
+      "layout_rules": [
+        "Pertanyaan tidak terpotong, tidak memakai ellipsis, dan tidak tertutup kontrol.",
+        "Ukuran kartu menyesuaikan viewport; gunakan scroll halaman jika ruang vertikal tidak cukup.",
+        "Hindari ornamen hati berlebihan, gradien ramai, dan elemen yang mengalihkan fokus.",
+        "Kontrol utama tetap mudah dijangkau di layar kecil."
+      ]
+    },
+    "responsive": {
+      "approach": "Mobile-first",
+      "small_viewport_minimum_test_width_px": 320,
+      "layout": "Satu kartu aktif di tengah layar dengan kontrol yang dapat membungkus atau menumpuk secara responsif.",
+      "desktop": "Deck tetap menjadi pusat perhatian, tidak diperbesar sampai mengorbankan proporsi kartu."
+    }
+  },
+  "technology": {
+    "architecture": "Static, client-side only; no backend or database.",
+    "approved_stack": [
+      {
+        "name": "HTML5",
+        "purpose": "Semantic markup and accessible controls."
+      },
+      {
+        "name": "Vanilla CSS",
+        "purpose": "Layout, design system, 3D transforms, transitions, and keyframes."
+      },
+      {
+        "name": "Vanilla JavaScript (ES Modules)",
+        "purpose": "Session state, rendering, shuffle, and interaction logic."
+      },
+      {
+        "name": "CSS 3D Transforms",
+        "purpose": "Perspective, card flip, and depth."
+      },
+      {
+        "name": "Web Animations API",
+        "purpose": "Coordinated or cancelable motion where CSS transitions are insufficient."
+      },
+      {
+        "name": "Pointer Events API",
+        "purpose": "Unified mouse, touch, and pen interaction for drag and swipe."
+      },
+      {
+        "name": "JSON",
+        "purpose": "Static question bank."
+      }
+    ],
+    "deferred_dependency": {
+      "name": "GSAP",
+      "status": "deferred",
+      "rule": "Do not install or import in the initial implementation. Consider only if native CSS and JavaScript fail to achieve the desired motion quality or animation coordination, after testing and profiling.",
+      "adoption_condition": "Document the concrete animation limitation and the smallest necessary use before adding the dependency."
+    },
+    "excluded": [
+      "React",
+      "Vue",
+      "Next.js",
+      "Tailwind CSS",
+      "backend frameworks",
+      "database",
+      "authentication",
+      "mandatory bundler"
+    ],
+    "deployment": {
+      "type": "Static hosting over HTTPS",
+      "options": [
+        "GitHub Pages",
+        "Cloudflare Pages"
+      ],
+      "decision": "Hosting provider not finalized; no provider-specific implementation required.",
+      "local_development": "Serve project over a local HTTP server; ES modules and fetch of JSON should not rely on opening index.html via file://."
+    },
+    "project_structure": {
+      "index.html": "Semantic application shell and screens.",
+      "assets/css/style.css": "Design tokens, layout, card styling, and responsive rules.",
+      "assets/css/animations.css": "Animation keyframes, transforms, and reduced-motion styles.",
+      "assets/js/app.js": "Application entry point, screen transitions, rendering, and accessible controls.",
+      "assets/js/deck.js": "Question validation, shuffle, navigation, and session state.",
+      "assets/js/motion.js": "Animation coordination, cancellation, and reduced-motion handling.",
+      "assets/js/gestures.js": "Pointer event handling, swipe thresholds, and drag feedback.",
+      "assets/fonts/": "Optional self-hosted font files.",
+      "data/questions.json": "Exactly 60 question objects from the curated question bank.",
+      "favicon.svg": "Project icon.",
+      "README.md": "Local run instructions, architecture, content editing, and deployment.",
+      "prd.json": "Product requirements reference."
+    }
+  },
+  "animation_requirements": {
+    "priority": "P0; animation is a core product experience, not optional decoration.",
+    "motion_direction": "Tactile, natural, refined, and responsive; simulate a physical deck of cards without sacrificing readability.",
+    "implementation_rules": [
+      "Use native CSS transforms, opacity, and Web Animations API where useful before adding libraries.",
+      "Separate card-position transforms from card-face rotation using wrapper elements to avoid transform conflicts.",
+      "Use perspective, transform-style: preserve-3d, rotateY, and backface-visibility for card flip; hide inactive face from accessibility tree.",
+      "Render one active card and up to four decorative layers, not 60 animated DOM cards.",
+      "Use requestAnimationFrame when necessary to batch drag updates; avoid layout reads and writes on every pointer event.",
+      "Avoid animating layout properties such as top, left, width, and height for routine card transitions.",
+      "Do not introduce unnecessary continuous animations or permanent will-change on every element.",
+      "Use a single transition coordinator and gate repeated navigation during in-flight transitions.",
+      "Handle pointercancel, lost pointer capture, viewport resize, and canceled animations; recover to a consistent visual and logical state.",
+      "Do not require hover, motion, or gestures as the only way to navigate."
+    ],
+    "catalog": [
+      {
+        "id": "deck_entrance",
+        "trigger": "Initial welcome screen",
+        "behavior": "Kartu muncul dengan opacity dan translasi ringan, lalu membentuk tumpukan.",
+        "duration_ms_target": [
+          450,
+          700
+        ]
+      },
+      {
+        "id": "shuffle",
+        "trigger": "Start or restart session",
+        "behavior": "Lapisan visual menyebar, berotasi ringan, kemudian menyatu kembali; urutan logis sudah diacak secara terpisah.",
+        "duration_ms_target": [
+          700,
+          1100
+        ]
+      },
+      {
+        "id": "draw",
+        "trigger": "First card or next card arrival",
+        "behavior": "Kartu aktif terangkat dan menetap di depan tumpukan dengan perubahan skala halus.",
+        "duration_ms_target": [
+          250,
+          420
+        ]
+      },
+      {
+        "id": "flip",
+        "trigger": "Activate an unrevealed card",
+        "behavior": "Rotasi 3D 180 derajat yang memperlihatkan pertanyaan tanpa teks terbalik.",
+        "duration_ms_target": [
+          350,
+          550
+        ]
+      },
+      {
+        "id": "drag",
+        "trigger": "Pointer movement on active card",
+        "behavior": "Kartu mengikuti posisi horizontal pointer dan sedikit berotasi; perpindahan visual mengikuti interaksi langsung.",
+        "duration_ms_target": null
+      },
+      {
+        "id": "swipe_exit",
+        "trigger": "Valid horizontal swipe or navigation button",
+        "behavior": "Kartu keluar mengikuti arah navigasi dengan translasi, rotasi ringan, dan opacity; kartu berikutnya muncul.",
+        "duration_ms_target": [
+          220,
+          360
+        ]
+      },
+      {
+        "id": "spring_return",
+        "trigger": "Insufficient swipe, invalid direction, or drag cancellation",
+        "behavior": "Kartu kembali ke titik awal dengan easing menyerupai spring, tanpa mengganti indeks.",
+        "duration_ms_target": [
+          220,
+          380
+        ]
+      },
+      {
+        "id": "stack_adjustment",
+        "trigger": "Committed card navigation",
+        "behavior": "Posisi dan kedalaman lapisan dekoratif berubah secara halus sesuai kartu yang tersisa.",
+        "duration_ms_target": [
+          220,
+          380
+        ]
+      },
+      {
+        "id": "completion",
+        "trigger": "Advance from card 60",
+        "behavior": "Dek selesai dan pesan penutup muncul secara lembut, tanpa confetti atau elemen penilaian.",
+        "duration_ms_target": [
+          350,
+          600
+        ]
+      }
+    ],
+    "gesture_defaults": {
+      "horizontal_swipe_threshold": "max(56px, 25% of card width); tune after real-device testing.",
+      "axis_lock": "Horizontal drag begins after clear horizontal intent; vertical page scrolling remains available.",
+      "left_swipe": "Next if revealed; unrevealed cards may be skipped using the explicit Lewati control.",
+      "right_swipe": "Previous if a previous index exists.",
+      "pointer_capture": "Capture active pointer after horizontal drag starts; release on finish or cancel.",
+      "tap_vs_drag": "Suppress click-to-flip following a drag so one gesture cannot both navigate and flip.",
+      "touch_action": "pan-y on draggable card; do not disable page zoom.",
+      "invalid_swipe": "Return to origin without changing state.",
+      "keyboard": "Enter/Space on focused card reveals it; visible navigation buttons work with native keyboard activation; optional ArrowLeft for previous and ArrowRight for next when focus is in the deck and no conflicting control is active."
+    },
+    "reduced_motion": "Respect prefers-reduced-motion. Replace shuffle, rotation, spring, and large translations with instant state changes or subtle opacity transitions of at most 120 ms. All functionality remains available.",
+    "performance": "Target smooth animation near 60 FPS on capable devices; validate on representative desktop and mobile hardware. No universal FPS guarantee. Interaction correctness and accessibility take precedence over decorative effects."
+  },
+  "state_management": {
+    "persistence": "In-memory only. No cookies, localStorage, sessionStorage, or saved answers in MVP.",
+    "session_state": {
+      "phase": [
+        "welcome",
+        "loading",
+        "shuffling",
+        "playing",
+        "completed",
+        "error"
+      ],
+      "deckOrder": "Array of 60 unique question IDs shuffled using Fisher-Yates or equivalent unbiased shuffle.",
+      "currentIndex": "Zero-based integer 0..59 while playing.",
+      "revealedIds": "Set of question IDs revealed in this session; navigation back does not reset it.",
+      "isAnimating": "Boolean or equivalent transition lock.",
+      "pointerState": "Transient pointer ID, starting coordinates, drag offset, and axis/gesture state."
+    },
+    "rules": [
+      "Validate the question data before starting a session.",
+      "Shuffle a copy of the source IDs once per session; do not generate a random question on every next action.",
+      "Restart creates a new shuffle and clears transient state and revealed IDs; it may coincidentally produce the same order or first card.",
+      "Advance and skip both increment the index by exactly one. Revisiting via Previous is intentional and does not count as a random duplicate.",
+      "At index 59, advance or skip changes phase to completed; never access an out-of-bounds question.",
+      "Do not infer whether a question has been answered from a reveal or navigation action.",
+      "Commit navigation exactly once per accepted interaction; reset locks when animations finish, cancel, or are bypassed.",
+      "Keep decorative stack elements non-interactive and excluded from assistive technology."
+    ]
+  },
+  "functional_requirements": [
+    {
+      "id": "FR-01",
+      "priority": "P0",
+      "name": "Welcome screen",
+      "requirement": "Show project identity, introduction, and a start button; clearly indicate voluntary participation.",
+      "acceptance": [
+        "Mulai is reachable by mouse, touch, and keyboard.",
+        "No account, input form, or onboarding questionnaire is required."
+      ]
+    },
+    {
+      "id": "FR-02",
+      "priority": "P0",
+      "name": "Question bank",
+      "requirement": "Load and validate exactly 60 unique questions from local static JSON.",
+      "acceptance": [
+        "There are 60 valid unique IDs and normalized texts.",
+        "Invalid or unavailable JSON shows a recoverable error screen rather than a partial or broken deck."
+      ]
+    },
+    {
+      "id": "FR-03",
+      "priority": "P0",
+      "name": "Shuffle",
+      "requirement": "Create a randomized permutation when a session begins or restarts.",
+      "acceptance": [
+        "Every source question occurs exactly once in the generated order.",
+        "Previous and next reuse the same order throughout a session."
+      ]
+    },
+    {
+      "id": "FR-04",
+      "priority": "P0",
+      "name": "Card stack",
+      "requirement": "Present the active card over decorative layers resembling a physical card deck.",
+      "acceptance": [
+        "Only one card is actionable at a time.",
+        "At most five card surfaces are rendered as stack layers at once.",
+        "Layer count decreases as the end of the deck approaches."
+      ]
+    },
+    {
+      "id": "FR-05",
+      "priority": "P0",
+      "name": "Reveal question",
+      "requirement": "Allow a card to be opened through a natural 3D flip.",
+      "acceptance": [
+        "Before reveal, question is not visually or accessibly exposed by the inactive face.",
+        "After reveal, full question is readable and available to assistive technology.",
+        "Tap, click, and keyboard activation produce the same logical state."
+      ]
+    },
+    {
+      "id": "FR-06",
+      "priority": "P0",
+      "name": "Next and skip",
+      "requirement": "Allow voluntary advancement without collecting any response.",
+      "acceptance": [
+        "Next is enabled after reveal; skip is enabled regardless of reveal state.",
+        "One activation advances one card or completes the deck from the last card.",
+        "Skipping does not create penalties or ratings."
+      ]
+    },
+    {
+      "id": "FR-07",
+      "priority": "P0",
+      "name": "Previous card",
+      "requirement": "Revisit earlier cards in their original shuffled order.",
+      "acceptance": [
+        "Previous is disabled on the first card.",
+        "Revisited cards retain their revealed or unrevealed state.",
+        "No negative index can be reached."
+      ]
+    },
+    {
+      "id": "FR-08",
+      "priority": "P0",
+      "name": "Swipe and drag",
+      "requirement": "Support natural horizontal dragging with mouse and touch.",
+      "acceptance": [
+        "Valid left swipe on a revealed card advances once.",
+        "Valid right swipe returns to the previous card when available.",
+        "Short, canceled, or invalid swipes restore position without advancing.",
+        "Vertical scrolling and touch zoom remain usable."
+      ]
+    },
+    {
+      "id": "FR-09",
+      "priority": "P0",
+      "name": "Progress indicator",
+      "requirement": "Display the current position out of 60 cards.",
+      "acceptance": [
+        "Position matches currentIndex + 1.",
+        "Progress is not presented as a score, answer count, or measure of relationship quality."
+      ]
+    },
+    {
+      "id": "FR-10",
+      "priority": "P0",
+      "name": "Completion and restart",
+      "requirement": "Show a neutral completion screen and allow a fresh session.",
+      "acceptance": [
+        "Completion appears only when advancing or skipping from the final position.",
+        "Completion remains neutral even if all cards were skipped.",
+        "Main lagi resets the session and generates a new shuffle.",
+        "Restart during a session requests confirmation; cancel preserves the current state."
+      ]
+    },
+    {
+      "id": "FR-11",
+      "priority": "P0",
+      "name": "Animation coordination",
+      "requirement": "Implement the specified native animation catalog with stable state transitions.",
+      "acceptance": [
+        "Repeated rapid interactions cannot cause double advancement or stuck state.",
+        "Canceled transitions release locks and leave a usable screen.",
+        "Question text never flashes mirrored or appears from an incorrect card."
+      ]
+    },
+    {
+      "id": "FR-12",
+      "priority": "P0",
+      "name": "Responsive and accessible controls",
+      "requirement": "Make all essential actions accessible without relying on gestures or animation.",
+      "acceptance": [
+        "Visible buttons provide equivalent navigation.",
+        "Focus is visible and logical after screen or card changes.",
+        "Reduced-motion preference removes nonessential large motion.",
+        "All 60 questions are readable at tested viewport sizes."
+      ]
+    },
+    {
+      "id": "FR-13",
+      "priority": "P0",
+      "name": "Privacy and no scoring",
+      "requirement": "Provide questions only, with no data collection related to users or their answers.",
+      "acceptance": [
+        "No answer inputs, scoring, relationship report, or user account exists.",
+        "No application analytics or external question API requests.",
+        "Application does not persist personal or session information."
+      ]
+    }
+  ],
+  "non_functional_requirements": {
+    "performance": [
+      "Load only the assets required by the static experience; avoid unnecessary runtime dependencies.",
+      "Limit rendered stack layers and batch interactive visual updates.",
+      "Animation must not visibly block input or cause avoidable layout shifts on representative test devices.",
+      "Font loading and fallbacks must not prevent the question from being read."
+    ],
+    "accessibility": [
+      "Target WCAG 2.2 AA for applicable UI; validate rather than claim certification.",
+      "Ensure contrast of at least 4.5:1 for normal text and 3:1 for large text and essential non-text UI indicators where applicable.",
+      "Use semantic HTML, accessible names, visible focus indicators, and meaningful disabled states.",
+      "Target touch controls of at least 44 by 44 CSS pixels.",
+      "Use a polite live region or deliberate focus management to announce position and newly revealed content without duplicate announcements.",
+      "Hide inactive card faces and decorative layers from the accessibility tree.",
+      "Support browser zoom, vertical scrolling, and prefers-reduced-motion."
+    ],
+    "privacy": [
+      "No application-side recording, collection, storage, or transmission of answers.",
+      "No cookies, login, analytics, or browser storage for MVP session state.",
+      "Prefer local assets; no external font CDN or third-party script required.",
+      "Hosting provider may still process ordinary network/server access logs; do not promise absolute anonymity."
+    ],
+    "compatibility": [
+      "Test modern Chrome, Edge, Firefox, and Safari on desktop.",
+      "Test Safari on iOS and Chrome on Android, including touch gestures and reduced motion.",
+      "If 3D or Web Animations API features are unavailable, use CSS fallback or instant state transitions without losing navigation."
+    ],
+    "maintainability": [
+      "Separate content, deck logic, rendering, animation, and gesture handling.",
+      "Use CSS custom properties for colors, spacing, and motion timings.",
+      "Avoid hardcoding questions in markup or duplicating question data.",
+      "Use relative asset paths compatible with hosting under a repository subpath.",
+      "Document local serving and content editing in README."
+    ]
+  },
+  "testing_and_acceptance": {
+    "test_cases": [
+      {
+        "id": "TC-01",
+        "scenario": "Data validation",
+        "expected": "Exactly 60 valid questions and unique normalized text; bad data produces error state."
+      },
+      {
+        "id": "TC-02",
+        "scenario": "Shuffle integrity over repeated sessions",
+        "expected": "Every generated permutation contains the same 60 unique IDs, with no loss or extra item."
+      },
+      {
+        "id": "TC-03",
+        "scenario": "Complete sequential navigation",
+        "expected": "All 60 positions are reachable, then completion screen appears."
+      },
+      {
+        "id": "TC-04",
+        "scenario": "Previous and reveal state",
+        "expected": "Original ordering and each card reveal state are preserved."
+      },
+      {
+        "id": "TC-05",
+        "scenario": "Skip before and after reveal",
+        "expected": "Exactly one advance; no penalty, answer record, or forced reveal."
+      },
+      {
+        "id": "TC-06",
+        "scenario": "Valid, short, canceled, and invalid swipes",
+        "expected": "Valid gestures navigate once; all other cases return to origin."
+      },
+      {
+        "id": "TC-07",
+        "scenario": "Rapid clicks, swipes, and animation cancellation",
+        "expected": "No duplicate advancement, stale card, stuck lock, or out-of-range index."
+      },
+      {
+        "id": "TC-08",
+        "scenario": "Restart, cancel restart, and play again",
+        "expected": "Confirm resets correctly; cancel preserves; completion can return to last card."
+      },
+      {
+        "id": "TC-09",
+        "scenario": "Viewport and long question layout",
+        "expected": "Full question and essential controls remain reachable at 320, 375, 390, 768, 1024, and 1440 CSS px widths, including short viewports and orientation changes."
+      },
+      {
+        "id": "TC-10",
+        "scenario": "Keyboard and screen reader interaction",
+        "expected": "All essential actions are usable and inactive faces are not announced."
+      },
+      {
+        "id": "TC-11",
+        "scenario": "Reduced motion",
+        "expected": "Same logical results without nonessential flip, shuffle, spring, or travel motion."
+      },
+      {
+        "id": "TC-12",
+        "scenario": "Privacy and network inspection",
+        "expected": "No user input data, tracking, persistence, or third-party runtime API call is present."
+      },
+      {
+        "id": "TC-13",
+        "scenario": "Mobile and desktop animation review",
+        "expected": "Responsive drag, smooth transitions, readable typography, no mirrored text or excessive jank on tested devices."
+      },
+      {
+        "id": "TC-14",
+        "scenario": "Static hosting and reload",
+        "expected": "All relative assets load from HTTP(S), including under a subpath; reload resets to welcome."
+      },
+      {
+        "id": "TC-15",
+        "scenario": "Editorial review of 60 cards",
+        "expected": "All cards are suited to dating couples, include no operational household prompts, and invite reflection without requiring a specific answer."
+      }
+    ],
+    "definition_of_done": [
+      "All P0 requirements and applicable acceptance tests pass.",
+      "Exactly 60 questions are reviewed for relevance, uniqueness, tone, and readability.",
+      "All primary interactions work on desktop and mobile; animation quality is reviewed visually on real or representative devices.",
+      "Reduced motion, keyboard navigation, contrast, and focus are verified.",
+      "No score, answer collection, backend, authentication, or unnecessary dependency is present.",
+      "Static deployment and README instructions work."
+    ]
+  },
+  "implementation_plan": [
+    {
+      "phase": 1,
+      "name": "Foundation and content",
+      "deliverables": [
+        "Static project structure",
+        "60-question JSON bank",
+        "Data validation",
+        "Design tokens"
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "Core deck and screens",
+      "deliverables": [
+        "Welcome, deck, completion, error screens",
+        "Shuffle",
+        "Reveal state",
+        "Navigation",
+        "Restart"
+      ]
+    },
+    {
+      "phase": 3,
+      "name": "Premium motion",
+      "deliverables": [
+        "Deck entrance",
+        "Shuffle",
+        "Draw",
+        "3D flip",
+        "Pointer drag/swipe",
+        "Spring return",
+        "Transition coordinator",
+        "Reduced motion"
+      ]
+    },
+    {
+      "phase": 4,
+      "name": "Polish and QA",
+      "deliverables": [
+        "Responsive and accessibility refinements",
+        "Editorial review",
+        "Cross-browser testing",
+        "Performance profiling",
+        "Rapid-input and cancellation tests"
+      ]
+    },
+    {
+      "phase": 5,
+      "name": "Release",
+      "deliverables": [
+        "Static hosting configuration",
+        "README",
+        "Final validation",
+        "Deployable website"
+      ]
+    }
+  ],
+  "risks_and_mitigations": [
+    {
+      "risk": "Deep questions are treated as loyalty tests or predictions of real behavior.",
+      "mitigation": "Use voluntary skip, neutral copy, diverse question tone, and no interpretation or scores."
+    },
+    {
+      "risk": "Too much content focuses on marriage logistics instead of strengthening the current relationship.",
+      "mitigation": "Exclude operational household questions and keep future scenarios as a minority of the deck."
+    },
+    {
+      "risk": "Animations cause jank, state conflicts, or difficulty navigating on phones.",
+      "mitigation": "Limit rendered layers, separate transform wrappers, use a transition coordinator, and validate on touch devices."
+    },
+    {
+      "risk": "Native animation complexity leads to premature dependencies.",
+      "mitigation": "Ship native implementation first; consider GSAP only for a demonstrated limitation."
+    },
+    {
+      "risk": "Long Indonesian questions overflow small card layouts.",
+      "mitigation": "Test all 60 strings and allow responsive card height and page scrolling instead of clipping or truncating."
+    },
+    {
+      "risk": "Sensitive questions create discomfort or pressure.",
+      "mitigation": "Clearly allow skipping or ending the conversation; no requirement to disclose, forgive, or agree."
+    }
+  ],
+  "question_bank": {
+    "status": "proposed_editorial_draft",
+    "total": 60,
+    "notes": "Complete initial content draft. Internal categories are editorial metadata only, not separate decks or user-facing labels. Questions about marriage are hypothetical and focus on acceptance or commitment, not domestic routines.",
+    "questions": [
+      {
+        "id": "RC-001",
+        "category": "emotional_connection",
+        "text": "Kapan kamu merasa paling dicintai olehku?"
+      },
+      {
+        "id": "RC-002",
+        "category": "emotional_connection",
+        "text": "Hal kecil apa yang kulakukan yang ternyata sangat berarti bagimu?"
+      },
+      {
+        "id": "RC-003",
+        "category": "emotional_connection",
+        "text": "Kapan kamu merasa paling dekat denganku tanpa perlu banyak bicara?"
+      },
+      {
+        "id": "RC-004",
+        "category": "emotional_connection",
+        "text": "Pernahkah kamu merasa kesepian meskipun sedang bersamaku?"
+      },
+      {
+        "id": "RC-005",
+        "category": "emotional_connection",
+        "text": "Apa yang paling kamu rindukan dari hubungan kita ketika kita berjauhan?"
+      },
+      {
+        "id": "RC-006",
+        "category": "emotional_connection",
+        "text": "Apa yang bisa kulakukan agar kamu merasa lebih dipahami, bukan sekadar didengarkan?"
+      },
+      {
+        "id": "RC-007",
+        "category": "emotional_connection",
+        "text": "Momen apa dalam hubungan kita yang ingin kamu ingat seumur hidup?"
+      },
+      {
+        "id": "RC-008",
+        "category": "emotional_connection",
+        "text": "Apa bentuk perhatian yang paling kamu butuhkan ketika sedang mengalami hari yang berat?"
+      },
+      {
+        "id": "RC-009",
+        "category": "emotional_connection",
+        "text": "Apa yang ingin kamu lakukan lebih sering bersamaku agar kita semakin dekat?"
+      },
+      {
+        "id": "RC-010",
+        "category": "emotional_connection",
+        "text": "Apa hal tentang hubungan kita yang menurutmu tidak boleh kita anggap remeh?"
+      },
+      {
+        "id": "RC-011",
+        "category": "honesty_vulnerability",
+        "text": "Apa hal tentang dirimu yang paling kamu takut aku ketahui?"
+      },
+      {
+        "id": "RC-012",
+        "category": "honesty_vulnerability",
+        "text": "Apa yang belum kamu ceritakan kepadaku karena takut aku akan meninggalkanmu?"
+      },
+      {
+        "id": "RC-013",
+        "category": "honesty_vulnerability",
+        "text": "Pernahkah kamu berpura-pura baik-baik saja di depanku karena takut membebaniku?"
+      },
+      {
+        "id": "RC-014",
+        "category": "honesty_vulnerability",
+        "text": "Apa ketakutan terbesar yang kamu rasakan ketika semakin dekat dengan seseorang?"
+      },
+      {
+        "id": "RC-015",
+        "category": "honesty_vulnerability",
+        "text": "Bagian mana dari dirimu yang paling ingin kamu terima, tetapi masih sulit kamu terima sendiri?"
+      },
+      {
+        "id": "RC-016",
+        "category": "honesty_vulnerability",
+        "text": "Apa kebutuhan emosionalmu yang selama ini sulit kamu sampaikan kepadaku?"
+      },
+      {
+        "id": "RC-017",
+        "category": "honesty_vulnerability",
+        "text": "Apakah ada orang lain yang lebih mengenalmu daripada aku?"
+      },
+      {
+        "id": "RC-018",
+        "category": "honesty_vulnerability",
+        "text": "Pengalaman masa lalu apa yang memengaruhi caramu menerima cinta hari ini?"
+      },
+      {
+        "id": "RC-019",
+        "category": "honesty_vulnerability",
+        "text": "Apa yang paling sulit bagimu untuk percayai ketika aku mengatakan bahwa aku mencintaimu?"
+      },
+      {
+        "id": "RC-020",
+        "category": "honesty_vulnerability",
+        "text": "Apa yang ingin kamu dengar dariku, tetapi tidak pernah berani kamu minta?"
+      },
+      {
+        "id": "RC-021",
+        "category": "trust_loyalty",
+        "text": "Jika aku selingkuh, apakah kamu akan memaafkanku?"
+      },
+      {
+        "id": "RC-022",
+        "category": "trust_loyalty",
+        "text": "Menurutmu, pada titik mana kedekatan dengan orang lain berubah menjadi perselingkuhan?"
+      },
+      {
+        "id": "RC-023",
+        "category": "trust_loyalty",
+        "text": "Apa yang paling bisa membuatmu kehilangan kepercayaan kepadaku?"
+      },
+      {
+        "id": "RC-024",
+        "category": "trust_loyalty",
+        "text": "Jika kamu mulai memiliki perasaan terhadap orang lain, bagaimana kamu akan menyikapinya?"
+      },
+      {
+        "id": "RC-025",
+        "category": "trust_loyalty",
+        "text": "Menurutmu, apa perbedaan antara menjaga privasi dan menyembunyikan sesuatu dari pasangan?"
+      },
+      {
+        "id": "RC-026",
+        "category": "trust_loyalty",
+        "text": "Apa yang membuatmu merasa aman untuk mempercayakan perasaanmu kepadaku?"
+      },
+      {
+        "id": "RC-027",
+        "category": "trust_loyalty",
+        "text": "Jika kamu mengetahui aku pernah berbohong tentang sesuatu yang penting, apa yang kamu butuhkan dariku?"
+      },
+      {
+        "id": "RC-028",
+        "category": "trust_loyalty",
+        "text": "Apakah ada batasan dalam hubungan dengan orang lain yang menurutmu penting untuk kita sepakati?"
+      },
+      {
+        "id": "RC-029",
+        "category": "trust_loyalty",
+        "text": "Jika seseorang yang lebih menarik menurutmu mendekatimu, apa arti komitmen kita dalam situasi itu?"
+      },
+      {
+        "id": "RC-030",
+        "category": "trust_loyalty",
+        "text": "Menurutmu, apakah kepercayaan yang pernah rusak bisa kembali seperti semula?"
+      },
+      {
+        "id": "RC-031",
+        "category": "conflict_repair",
+        "text": "Apa yang biasanya kamu butuhkan dariku ketika kita sedang bertengkar?"
+      },
+      {
+        "id": "RC-032",
+        "category": "conflict_repair",
+        "text": "Pernahkah ada perkataan atau tindakanku yang melukaimu, tetapi belum sempat kita bicarakan dengan baik?"
+      },
+      {
+        "id": "RC-033",
+        "category": "conflict_repair",
+        "text": "Apa yang membuatmu merasa sebuah permintaan maaf benar-benar tulus?"
+      },
+      {
+        "id": "RC-034",
+        "category": "conflict_repair",
+        "text": "Kesalahan seperti apa yang menurutmu tidak bisa kamu maafkan dalam sebuah hubungan?"
+      },
+      {
+        "id": "RC-035",
+        "category": "conflict_repair",
+        "text": "Ketika kita tidak sepakat, apa yang membuatmu tetap merasa dihargai?"
+      },
+      {
+        "id": "RC-036",
+        "category": "conflict_repair",
+        "text": "Saat kamu membutuhkan ruang untuk sendiri, bagaimana kamu ingin kita tetap menjaga hubungan?"
+      },
+      {
+        "id": "RC-037",
+        "category": "conflict_repair",
+        "text": "Apa kebiasaan kita saat menghadapi masalah yang menurutmu perlu kita ubah?"
+      },
+      {
+        "id": "RC-038",
+        "category": "conflict_repair",
+        "text": "Bagaimana kita bisa memperbaiki hubungan ketika salah satu dari kita merasa sudah berusaha sendirian?"
+      },
+      {
+        "id": "RC-039",
+        "category": "identity_boundaries",
+        "text": "Apakah ada bagian dari diriku yang sebenarnya sulit kamu terima?"
+      },
+      {
+        "id": "RC-040",
+        "category": "identity_boundaries",
+        "text": "Apakah kamu mencintaiku karena siapa diriku sekarang, atau karena siapa yang kamu harapkan dariku?"
+      },
+      {
+        "id": "RC-041",
+        "category": "identity_boundaries",
+        "text": "Dalam hal apa kamu ingin tetap menjadi dirimu sendiri meskipun hubungan kita semakin serius?"
+      },
+      {
+        "id": "RC-042",
+        "category": "identity_boundaries",
+        "text": "Apa batasan pribadi yang penting bagimu meskipun kita saling mencintai?"
+      },
+      {
+        "id": "RC-043",
+        "category": "identity_boundaries",
+        "text": "Prinsip hidup apa yang tidak akan kamu korbankan, bahkan demi aku?"
+      },
+      {
+        "id": "RC-044",
+        "category": "identity_boundaries",
+        "text": "Apa yang ingin kamu ubah dalam dirimu karena pilihanmu sendiri, bukan karena tuntutanku?"
+      },
+      {
+        "id": "RC-045",
+        "category": "identity_boundaries",
+        "text": "Apa yang membuatmu merasa dihormati ketika kamu belum siap menerima suatu bentuk kedekatan?"
+      },
+      {
+        "id": "RC-046",
+        "category": "identity_boundaries",
+        "text": "Apa perbedaan antara kita yang justru ingin kamu pertahankan?"
+      },
+      {
+        "id": "RC-047",
+        "category": "commitment_growth",
+        "text": "Apa arti hubungan yang serius bagimu, di luar status atau rencana pernikahan?"
+      },
+      {
+        "id": "RC-048",
+        "category": "commitment_growth",
+        "text": "Apa yang membuatmu yakin ingin terus menjalani hubungan ini denganku?"
+      },
+      {
+        "id": "RC-049",
+        "category": "commitment_growth",
+        "text": "Apa keraguan terbesarmu jika suatu hari kita memutuskan untuk menikah?"
+      },
+      {
+        "id": "RC-050",
+        "category": "commitment_growth",
+        "text": "Bagaimana kamu membedakan keinginan untuk terus bersamaku dengan rasa takut kehilangan aku?"
+      },
+      {
+        "id": "RC-051",
+        "category": "commitment_growth",
+        "text": "Jika suatu hari perasaanmu terhadapku berubah, bagaimana kamu ingin membicarakannya denganku?"
+      },
+      {
+        "id": "RC-052",
+        "category": "commitment_growth",
+        "text": "Apa yang ingin kita tumbuhkan bersama sebelum melangkah ke jenjang yang lebih serius?"
+      },
+      {
+        "id": "RC-053",
+        "category": "commitment_growth",
+        "text": "Jika impian terbesar kita membawa kita ke arah yang berbeda, bagaimana kamu ingin kita mengambil keputusan?"
+      },
+      {
+        "id": "RC-054",
+        "category": "commitment_growth",
+        "text": "Apa tanda bahwa memperjuangkan hubungan masih sehat bagi kita, dan kapan kita perlu mempertimbangkan arah yang berbeda?"
+      },
+      {
+        "id": "RC-055",
+        "category": "future_uncertainty",
+        "text": "Jika nanti kita menikah dan aku divonis mandul, apakah kamu masih menerimaku?"
+      },
+      {
+        "id": "RC-056",
+        "category": "future_uncertainty",
+        "text": "Jika keluargamu tidak merestui hubungan kita, bagaimana kamu akan mengambil keputusan?"
+      },
+      {
+        "id": "RC-057",
+        "category": "future_uncertainty",
+        "text": "Jika kondisi finansialku jauh lebih buruk daripada saat ini, apakah keputusanmu untuk melangkah lebih serius denganku akan berubah?"
+      },
+      {
+        "id": "RC-058",
+        "category": "future_uncertainty",
+        "text": "Jika suatu hari aku mengalami sakit yang mengubah cara kita menjalani hubungan, apa yang akan menjadi pertimbanganmu dalam menghadapi keadaan itu?"
+      },
+      {
+        "id": "RC-059",
+        "category": "future_uncertainty",
+        "text": "Jika kita harus menjalani hubungan jarak jauh lebih lama dari yang kita bayangkan, apa yang kamu butuhkan agar hubungan kita tetap sehat?"
+      },
+      {
+        "id": "RC-060",
+        "category": "future_uncertainty",
+        "text": "Jika kehidupan yang kita impikan bersama ternyata tidak terwujud, apa yang masih ingin kamu perjuangkan dalam hubungan kita?"
+      }
+    ]
+  }
+}

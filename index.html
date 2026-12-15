@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5eee4">
+  <meta name="description" content="Relation Card, 60 kartu percakapan untuk saling memahami dan mengenal pasangan lebih dekat.">
+  <title>Relation Card — Ruang untuk saling mengenal</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/animations.css">
+  <script type="module" src="./assets/js/app.js"></script>
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 96 96">
+      <ellipse cx="48" cy="48" rx="18" ry="42" transform="rotate(36 48 48)"/>
+      <ellipse cx="48" cy="48" rx="18" ry="42" transform="rotate(-36 48 48)"/>
+    </symbol>
+    <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="arrow-left" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="restart-icon" viewBox="0 0 24 24"><path d="M4 4v6h6M4.6 10A8 8 0 1 1 5 16"/></symbol>
+  </svg>
+
+  <header class="site-header shell">
+    <div class="wordmark">
+      <span class="brand-seal"><svg aria-hidden="true"><use href="#mark"/></svg></span>
+      Relation Card
+    </div>
+    <p class="tagline" lang="en"><span>One card. Two hearts.</span> <span>Honest conversations.</span></p>
+  </header>
+
+  <main class="shell">
+    <noscript><p class="notice">Aktifkan JavaScript untuk memainkan Relation Card.</p></noscript>
+    <section id="welcome" aria-labelledby="welcome-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1 id="welcome-title">Seberapa dalam<br> kita <em>saling mengenal?</em></h1>
+          <p class="intro">60 pertanyaan untuk mengenalmu lebih jauh, bukan sekadar lebih lama.</p>
+          <button type="button" id="start" class="button primary">
+            Mulai Percakapan <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg>
+          </button>
+        </div>
+        <div class="showcase" aria-hidden="true">
+          <div class="preview-stack">
+            <div class="preview-card preview-far"></div>
+            <div class="preview-card preview-mid"></div>
+            <div class="preview-card preview-top card-back">
+              <div class="back-design">
+                <svg class="card-mark"><use href="#mark"/></svg>
+                <span class="card-wordmark">Relation Card</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="principle">
+        <p class="principle-lead">Tidak ada jawaban benar atau salah.</p>
+        <p>Jawablah dengan jujur, dengarkan satu sama lain, dan lewati pertanyaan yang belum siap kalian bahas.</p>
+      </aside>
+    </section>
+
+    <section id="loading" class="message-screen" aria-labelledby="loading-title" hidden>
+      <h2 id="loading-title" tabindex="-1">Menyiapkan kartu…</h2>
+    </section>
+
+    <section id="deck" class="deck-screen" aria-labelledby="deck-title" hidden>
+      <h1 id="deck-title" class="sr-only">Dek percakapan</h1>
+      <div class="deck-toolbar">
+        <div>
+          <p id="position" class="position" role="status"></p>
+          <progress id="progress" value="1" max="60" aria-label="Posisi kartu dalam dek"></progress>
+        </div>
+        <button type="button" id="restart" class="button text-button">
+          <svg class="icon" aria-hidden="true"><use href="#restart-icon"/></svg> Mulai ulang
+        </button>
+      </div>
+      <div class="play-area">
+        <div id="stack" class="stack">
+          <div id="layers" aria-hidden="true"></div>
+          <article id="card" class="active-card">
+            <div id="faces" class="faces">
+              <button type="button" id="reveal" class="face card-back" aria-label="Buka kartu" aria-describedby="card-hint">
+                <span class="back-design" aria-hidden="true">
+                  <svg class="card-mark"><use href="#mark"/></svg>
+                  <span class="card-wordmark">Relation Card</span>
+                </span>
+              </button>
+              <div id="front" class="face card-front" aria-hidden="true" inert>
+                <span class="front-brand" aria-hidden="true">Relation Card</span>
+                <h2 id="question" tabindex="-1"></h2>
+                <span class="front-colophon" aria-hidden="true"><svg class="front-mark"><use href="#mark"/></svg></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <p id="card-hint" class="card-hint">Ketuk kartu untuk membukanya.</p>
+      <nav class="deck-actions" aria-label="Navigasi kartu">
+        <button type="button" id="previous" class="button secondary">
+          <svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> Sebelumnya
+        </button>
+        <button type="button" id="next" class="button primary">
+          Selanjutnya <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg>
+        </button>
+        <button type="button" id="skip" class="button text-button">Lewati pertanyaan</button>
+      </nav>
+    </section>
+
+    <section id="completion" class="message-screen" aria-labelledby="completion-title" hidden>
+      <span class="message-mark" aria-hidden="true"><svg><use href="#mark"/></svg></span>
+      <h1 id="completion-title" tabindex="-1">Masih banyak hal untuk <em>saling mengenal.</em></h1>
+      <p>Enam puluh kartu telah tersedia untuk kalian jelajahi. Semoga percakapan hari ini membuat kalian semakin memahami satu sama lain.</p>
+      <div class="message-actions">
+        <button type="button" id="last" class="button secondary">
+          <svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> Kartu terakhir
+        </button>
+        <button type="button" id="again" class="button primary">Main lagi</button>
+      </div>
+    </section>
+
+    <section id="error" class="message-screen" aria-labelledby="error-title" hidden>
+      <h1 id="error-title" tabindex="-1">Pertanyaan belum dapat dimuat.</h1>
+      <button type="button" id="retry" class="button primary">Coba lagi</button>
+    </section>
+  </main>
+
+  <dialog id="restart-dialog" aria-labelledby="restart-title">
+    <form method="dialog">
+      <h2 id="restart-title">Mulai ulang sesi?</h2>
+      <p>Seluruh kartu akan diacak kembali.</p>
+      <div class="message-actions">
+        <button type="submit" class="button secondary" value="cancel" autofocus>Batal</button>
+        <button type="submit" class="button primary" value="restart">Mulai ulang</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

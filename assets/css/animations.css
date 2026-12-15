@@ -1,0 +1,34 @@
+:root {
+  --settle: cubic-bezier(.22, .7, .2, 1);
+  --flip-time: 450ms;
+  --shuffle-time: 840ms;
+  --draw-time: 310ms;
+  --exit-time: 270ms;
+  --return-time: 300ms;
+  --stack-time: 280ms;
+  --completion-time: 430ms;
+}
+
+.preview-card { animation: deck-entrance 620ms var(--settle) both; }
+.preview-mid { animation-delay: 35ms; }
+.preview-top { animation-delay: 70ms; }
+
+@keyframes deck-entrance {
+  from { opacity: 0; transform: translateY(17px) rotate(-1deg) scale(.96); }
+  to { opacity: 1; transform: var(--rest); }
+}
+
+.faces { transition: transform var(--flip-time) cubic-bezier(.37, .05, .23, 1); }
+.faces.is-revealed { transform: rotateY(180deg); }
+.faces.without-flip { transition: none; }
+.layer { transition: opacity var(--stack-time) ease, transform var(--stack-time) var(--settle); }
+
+@supports not ((transform-style: preserve-3d) and (backface-visibility: hidden)) {
+  .faces, .faces.is-revealed, .card-front { transform: none; }
+  .face[aria-hidden="true"] { visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preview-card { animation: none; }
+  .faces, .layer { transition: none; }
+}
